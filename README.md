@@ -1,2 +1,2 @@
-# huda-beautyn
+# huda-beauty
 simple website
