@@ -1,0 +1,135 @@
+
+
+body{background-color:rgb(241, 222, 253);}
+
+.header
+{color:rgb(75, 33, 23);
+    display:flex;
+    flex-direction:column;
+    align-items:center; 
+    line-height:0px;
+}
+
+div h1{font-size: 85px;}
+
+div h2{font-weight: lighter;}
+
+
+.nav{
+    color:rgb(75, 33, 23);
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content:center;
+    line-height:104px
+    
+}
+
+div ul li{
+    display:inline;
+    
+    flex-direction:row;
+    flex-wrap:wrap;
+    border:1px solid;
+    border-radius:8px;
+    padding:10px;
+    margin: 35px;
+    line-height: 56px;
+}
+
+
+
+.main{ display:flex;
+    flex-direction:row ;
+    justify-content:space-between;
+    align-items:center;
+    overflow:auto;
+    border:1px solid rgb(75, 33, 23);
+    border-radius:8px;
+    background-color:rgb(75, 33, 23);
+    margin:30px;
+
+    
+}
+ #headline{ margin:20px;
+        font: bold 20px;
+        color:rgb(241, 222, 253);
+
+        
+}
+
+ div img{ margin: 20px;}
+
+
+
+ .sec{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    border: 15px double rgb(75, 33, 23);
+    border-radius: 8px;
+    margin:20px 40px 20px 40px;
+    padding:30px;
+    height:400px;
+    background-color:rgb(241, 222, 253);
+
+ }
+
+ .lab{
+    margin:10px;
+    font: 16px bold ;
+    color:rgb(82, 56, 110);
+    text-decoration: underline;
+ }
+.hr{ 
+    color:green;
+    text-decoration: underline;
+
+  }
+
+
+
+
+ .hh{ margin:10px;
+      font-size:20px bold ;
+      position: relative;
+      bottom: 10px;
+      top:4px;
+      line-height: 2px;
+      color:rgb(56, 38, 59)
+
+        
+    } 
+
+    #ph1{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        border: 2px dotted rgb(75, 33, 23);
+        border-radius: 8px;
+        margin:20px;
+        background-color:rgb(234, 205, 252);
+        height: 400px;
+        
+    }
+ 
+    #f{
+        height: 200px;
+        color:purple;
+        line-height: 60px;
+        font-size: larger ;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+ 
+
+     
+
+
+
+
+
+
